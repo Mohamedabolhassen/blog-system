@@ -1,19 +1,14 @@
-<<<<<<< HEAD
 # Laravel Simple Blog
 > **Search**  
 > [https://drive.google.com/file/d/1435iXjeanwvtm9JntSBH79007U7yD_-i/view?usp=sharing](#)
 
 <div align="center">
 
-![Simple Blog](public/favicon.ico)
 
-**A complete beginner-friendly Laravel blog project built with Blade, Eloquent, and Pest.**
 
-[![Laravel](https://img.shields.io/badge/Laravel-13-red.svg)](https://laravel.com)
-[![PHP](https://img.shields.io/badge/PHP-8.5-blue.svg)](https://www.php.net)
-[![SQLite Tests](https://img.shields.io/badge/Tests-Pest-green.svg)](https://pestphp.com)
+Uploading Untitled design.mp4…
 
-</div>
+
 
 ## Project Description
 

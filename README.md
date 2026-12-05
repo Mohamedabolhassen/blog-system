@@ -4,9 +4,8 @@
 
 <div align="center">
 
-
-
-Uploading Untitled design.mp4…
+> **Viedo-Explain-Porject**  
+> [https://drive.google.com/file/d/1T3u-gpdqhEgnnNlvoDTsKf5kzyKpJCjZ/view?usp=sharing](#)
 
 
 
@@ -188,21 +187,7 @@ php artisan serve
 
 Open `http://127.0.0.1:8000` in your browser.
 
-## Running Tests
 
-The feature tests use SQLite in memory as configured in [`phpunit.xml`](phpunit.xml).
-
-If SQLite is not enabled in the default PHP configuration, run:
-
-```powershell
-php -d extension=php_sqlite3.dll -d extension=php_pdo_sqlite.dll vendor/bin/pest --compact
-```
-
-To run the tests with Pest normally:
-
-```bash
-php artisan test
-```
 
 ## Important Artisan Commands
 
@@ -244,5 +229,4 @@ vendor/bin/pint --dirty --format agent
 
 This project is open source and available for educational use.
 =======
-# blog-system
->>>>>>> 2ecc44abb3ff975e5a2dc6e3f6adc907815d2aa1
+

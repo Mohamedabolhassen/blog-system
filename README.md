@@ -5,9 +5,7 @@
 <div align="center">
 
 
-### Project Explanation Video
-
-> **Place for the video link:**  
+### Project Explanation Video 
 > [https://drive.google.com/file/d/1T3u-gpdqhEgnnNlvoDTsKf5kzyKpJCjZ/view?usp=sharing](#)
 
 
@@ -29,18 +27,6 @@ The project includes:
 - One-to-many relationships for authors and categories
 - A many-to-many relationship between posts and tags
 
-
-
-
-## Project Preview
-
-The project uses the existing icon from [`public/favicon.ico`](public/favicon.ico) as a small preview image in this README.
-
-If you add a full screenshot later, replace the README logo line with:
-
-```md
-![Project Screenshot](docs/images/project-screenshot.png)
-```
 
 ## Technologies Used
 

@@ -4,8 +4,14 @@
 
 <div align="center">
 
-> **Viedo-Explain-Porject**  
+
+### Project Explanation Video
+
+> **Place for the video link:**  
 > [https://drive.google.com/file/d/1T3u-gpdqhEgnnNlvoDTsKf5kzyKpJCjZ/view?usp=sharing](#)
+
+
+
 
 
 
@@ -26,13 +32,6 @@ The project includes:
 
 
 
-### Project Explanation Video
-
-> **Place for the video link:**  
-> [Add your project explanation video link here](#)
-
-You can replace the placeholder above with a YouTube, Google Drive, or Loom link.
-
 ## Project Preview
 
 The project uses the existing icon from [`public/favicon.ico`](public/favicon.ico) as a small preview image in this README.
@@ -50,11 +49,8 @@ If you add a full screenshot later, replace the README logo line with:
 - Blade Templates
 - Eloquent ORM
 - Bootstrap 5 RTL
-- MySQL / SQLite for testing
-- Pest
-- Faker
-- Laravel Pint
-- Laravel Boost
+- MySQL 
+
 
 ## Main Features
 
@@ -65,7 +61,7 @@ If you add a full screenshot later, replace the README logo line with:
 - Paginate 10 posts per page
 - Show category, author, and tags
 - Create, edit, and delete posts
-- Attach or remove tags using a pivot table
+
 
 ### Categories
 

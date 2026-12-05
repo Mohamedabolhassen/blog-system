@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Laravel Simple Blog
 > **Search**  
 > [https://drive.google.com/file/d/1435iXjeanwvtm9JntSBH79007U7yD_-i/view?usp=sharing](#)
@@ -247,3 +248,6 @@ vendor/bin/pint --dirty --format agent
 ## License
 
 This project is open source and available for educational use.
+=======
+# blog-system
+>>>>>>> 2ecc44abb3ff975e5a2dc6e3f6adc907815d2aa1

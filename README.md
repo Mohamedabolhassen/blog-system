@@ -6,7 +6,7 @@
 
 Check out the latest version:
  [My Blog - Version 2](https://github.com/Mohamedabolhassen/full-blog-system)
-
+-----------------------------------------------------------------------------
 
 ## Project Description
 

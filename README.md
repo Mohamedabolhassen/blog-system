@@ -1,6 +1,11 @@
 - ** Search:** https://drive.google.com/file/d/1435iXjeanwvtm9JntSBH79007U7yD_-i/view?usp=sharing
 - **Project Explanation Video:** [Watch Project Explanation](https://drive.google.com/file/d/1T3u-gpdqhEgnnNlvoDTsKf5kzyKpJCjZ/view?usp=sharing)
 - **GitHub Repository:** [Laravel Simple Blog](https://github.com/Mohamedabolhassen/blog-system)
+- ---
+##  Other Versions
+
+Check out the latest version:
+ [My Blog - Version 2](https://github.com/Mohamedabolhassen/full-blog-system)
 
 
 ## Project Description
